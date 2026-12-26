@@ -1080,7 +1080,7 @@ export const gear: GearProduct[] = [
     notes: '$20-70/mo',
     why: [
       'Largest integration library',
-      'Connects GoHighLevel, Skool, email, YouTube',
+      'Connects GoHighLevel, email, YouTube',
       'No code required',
     ],
     useCase: 'Quick wins where you need two tools talking to each other now.',
@@ -1255,24 +1255,6 @@ export const gear: GearProduct[] = [
     aaronUses: true,
   },
   {
-    slug: 'skool',
-    name: 'Skool',
-    category: 'software-leadgen',
-    tier: 'growth',
-    priceLow: 99,
-    priceHigh: 99,
-    brand: 'Skool',
-    notes: '$99/mo',
-    why: [
-      'Courses + community in one',
-      "Where Aaron's coaching members live",
-      'Gamification built in',
-    ],
-    useCase: 'Anyone monetizing community access. Where the Crazy Simple YouTube community lives.',
-    imagePath: '/photos/gear/skool.jpg',
-    aaronUses: true,
-  },
-  {
     slug: 'calendly',
     name: 'Calendly',
     category: 'software-leadgen',
@@ -1336,7 +1318,7 @@ export const gear: GearProduct[] = [
     brand: 'Stripe',
     notes: '2.9% + $0.30 per transaction',
     why: [
-      'Connects to GoHighLevel and Skool',
+      'Connects to GoHighLevel',
       'Handles subscriptions and one-time payments',
       'Industry standard',
     ],
