@@ -61,7 +61,7 @@ export default function PrivacyPage() {
                 When you sign up for the Chapter Companion Kit, the worksheet
                 bundle, the prompt library, the community waitlist, or any
                 book launch list, we collect your first name and email address.
-                When you book a discovery call or sign up for coaching, we may
+                When you book a paid session or sign up for coaching, we may
                 also collect your business name, business type, and revenue
                 range. When you make a purchase, our payment processor (Stripe)
                 collects your payment information. We never see or store your

@@ -17,7 +17,6 @@ import { NextRequest, NextResponse } from 'next/server'
  *   - If bookPurchased: also adds to BOOK_BUYER_2026 (list 32) + tags
  *   - Uploads the receipt to Supabase Storage if configured
  *   - Fires the Vault Delivery email (template 106) for everyone
- *   - Fires the Bonus Call Confirmation email (template 107) for book buyers
  */
 
 const BREVO_API_KEY = process.env.BREVO_API_KEY
@@ -33,7 +32,6 @@ const LISTS = {
 
 const TEMPLATES = {
   VAULT_DELIVERY: 106, // CSY · Viral Video Vault Delivery
-  BONUS_CALL: 107, // CSY · Bonus Call Confirmation
 }
 
 const SITE = 'https://crazysimpleyoutube.com'
@@ -154,7 +152,7 @@ export async function POST(request: NextRequest) {
     const tags = ['viral', 'vault-opt', 'cohort-2026']
     if (bookPurchased) {
       listIds.push(LISTS.BOOK_BUYER)
-      tags.push('book-buyer', 'bonus-call-2026')
+      tags.push('book-buyer')
     }
 
     // Phone goes in a custom text attribute (not Brevo's strict SMS field,
@@ -234,13 +232,6 @@ export async function POST(request: NextRequest) {
       })
     } catch (e) {
       console.error('Vault delivery email failed for', email, e)
-    }
-    if (bookPurchased) {
-      try {
-        await sendTemplate(TEMPLATES.BONUS_CALL, email, firstName, {})
-      } catch (e) {
-        console.error('Bonus call email failed for', email, e)
-      }
     }
 
     return NextResponse.json({ success: true, bookPurchased })

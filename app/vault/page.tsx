@@ -103,22 +103,19 @@ export default function VaultPage() {
             className="font-sans text-xs font-bold tracking-[0.2em] uppercase"
             style={{ color: '#B8860B' }}
           >
-            Bonus
+            The book
           </div>
           <h3 className="mt-2 font-sans font-extrabold text-2xl sm:text-3xl leading-tight">
-            For everyone who has the book.
+            The Vault works best with the book.
           </h3>
           <p className="mt-4 font-sans text-base text-white/80 leading-relaxed">
-            If you have purchased{' '}
-            <strong className="text-white">Crazy Simple YouTube</strong>, you
-            also get a <strong className="text-white">2-hour live Zoom call</strong>{' '}
-            with me in late June 2026. Bring your channel. I review titles,
-            thumbnails, and descriptions live. Just check the box in the form
-            below.
+            The Vault gives you the blueprints.{' '}
+            <strong className="text-white">Crazy Simple YouTube</strong> gives
+            you the system behind them: 24 chapters on titles, thumbnails,
+            filming and turning viewers into clients.
           </p>
           <p className="mt-3 font-sans text-sm text-white/55">
-            Have not bought it yet? Grab it on Amazon: $9.99 Kindle, $20
-            paperback. Then check the box.
+            On Amazon: $9.99 Kindle, $20 paperback.
           </p>
           <a
             href={AMAZON_LINK}
@@ -140,10 +137,10 @@ export default function VaultPage() {
         <div className="rounded-2xl bg-white p-7 sm:p-9 shadow-2xl shadow-black/40">
           <div className="text-center mb-6">
             <h2 className="font-sans font-extrabold text-2xl sm:text-3xl text-vault-dark">
-              Get the Vault. Get the Bonus.
+              Get the Vault.
             </h2>
             <p className="mt-2 font-sans text-sm text-vault-dark/55">
-              One form. Both offers. Delivered to your inbox.
+              One form. Delivered to your inbox.
             </p>
           </div>
           <VaultForm />

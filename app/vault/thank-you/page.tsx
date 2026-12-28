@@ -61,19 +61,22 @@ export default async function VaultThankYouPage(props: {
               className="font-sans text-xs font-bold tracking-[0.18em] uppercase"
               style={{ color: '#B8860B' }}
             >
-              Plus
+              Thank you
             </div>
             <h2 className="mt-2 font-sans font-extrabold text-xl sm:text-2xl">
-              You are on the bonus call list.
+              Glad you have the book.
             </h2>
             <p className="mt-3 font-sans text-sm text-white/75 leading-relaxed">
-              Because you confirmed you bought the book, you are also locked in
-              for the 2-hour live Zoom with me in late June 2026.
+              Open the Vault next to it. Pick one blueprint that matches your
+              channel size and film it this Sunday.
             </p>
             <p className="mt-2 font-sans text-sm text-white/75 leading-relaxed">
-              Watch for a separate email with the call details. Once I lock the
-              exact date, you will get the Zoom link, a calendar invite, and
-              reminders.
+              The free Chapter Companion Kit has the worksheets and prompts for
+              every chapter:{' '}
+              <a href="/bonus" className="underline text-white">
+                get the kit
+              </a>
+              .
             </p>
           </div>
         ) : (
@@ -88,13 +91,11 @@ export default async function VaultThankYouPage(props: {
               Did not get the book yet?
             </h2>
             <p className="mt-3 font-sans text-sm text-white/75 leading-relaxed">
-              Book buyers get a 2-hour live Zoom call with me in late June. It
-              is the highest ROI 2 hours you can spend on your channel this
-              year.
+              The Vault shows you what to film. The book shows you how to turn
+              it into clients, one chapter at a time.
             </p>
             <p className="mt-2 font-sans text-sm text-white/75 leading-relaxed">
-              $9.99 Kindle. $20 paperback. Once you grab it, reply to my next
-              email and I will add you to the call list.
+              $9.99 Kindle. $20 paperback.
             </p>
             <a
               href={AMAZON_LINK}
