@@ -57,7 +57,7 @@ const tiers = [
       'A written plan within 24 hours of every call',
       'Everything in Systems Over Hustle',
     ],
-    cta: 'Book a Call',
+    cta: 'Start With the $497 Audit',
     href: '#book-call',
   },
   {
@@ -72,7 +72,7 @@ const tiers = [
       'A written plan within 24 hours of every call',
       'Everything in Traction',
     ],
-    cta: 'Book a Call',
+    cta: 'Start With the $497 Audit',
     href: '#book-call',
     featured: true,
   },
@@ -94,7 +94,7 @@ const tiers = [
       'Semantic topic mapping so a video ranks for a subject, not a phrase',
       'Everything in Momentum, community and group calls included',
     ],
-    cta: 'Book a Call',
+    cta: 'Start With the $497 Audit',
     href: '#book-call',
   },
 ]
@@ -149,11 +149,11 @@ const faqs = [
   },
   {
     q: 'How does pricing work?',
-    a: 'Each tier has a fixed monthly investment that we share on the discovery call once we know you\'re a fit. We don\'t list pricing publicly because the right tier depends on your stage and goals. We don\'t want anyone signing up for a tier that\'s wrong for them.',
+    a: 'Every price is on this page. There are no free calls. Start with the $497 Channel Audit and Plan, and the full $497 is credited toward your first month if you go on to any coaching tier.',
   },
   {
     q: 'Can you do a custom deal?',
-    a: 'Yes. For special situations (other coaches, mastermind partners, equity arrangements, etc.), we build custom packages. Mention that on your discovery call.',
+    a: 'Yes. For special situations (other coaches, mastermind partners, equity arrangements, etc.), we build custom packages. Email ac@aaroncuha.com with the details.',
   },
 ]
 
@@ -181,7 +181,7 @@ export default function WorkWithMePage() {
                 href="#book-call"
                 className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-brand-red text-white font-body font-bold text-base rounded-xl hover:bg-brand-red-light transition-colors shadow-lg shadow-brand-red/20"
               >
-                Book a Discovery Call
+                Book the $497 Audit
                 <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
                   <path strokeLinecap="round" strokeLinejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
                 </svg>
@@ -272,8 +272,8 @@ export default function WorkWithMePage() {
             ))}
           </div>
           <p className="mt-6 text-center font-body text-xs text-brand-cream/40">
-            Pricing shared on the discovery call. Each tier&apos;s investment
-            depends on your stage and goals.
+            Every coaching tier starts with the $497 Channel Audit and Plan,
+            credited in full toward your first month.
           </p>
         </section>
 
@@ -408,7 +408,7 @@ export default function WorkWithMePage() {
               rel="noopener noreferrer"
               className="mt-8 inline-flex items-center gap-2 px-8 py-4 bg-brand-red text-white font-body font-bold text-lg rounded-xl hover:bg-brand-red-light transition-colors shadow-lg shadow-brand-red/25 group"
             >
-              Book the Call
+              Book the Audit, $497
               <svg
                 className="w-5 h-5 transition-transform group-hover:translate-x-1"
                 fill="none"
@@ -432,7 +432,7 @@ export default function WorkWithMePage() {
           {/* Free path for those not ready to pay */}
           <div className="mt-6 rounded-2xl bg-white/[0.02] border border-white/[0.06] p-6 text-center">
             <p className="font-body text-sm text-brand-cream/65">
-              Not ready for the call?{' '}
+              Not ready for the audit?{' '}
               <a
                 href="/community"
                 className="text-brand-red hover:text-brand-red-light underline underline-offset-2 font-semibold"
@@ -493,13 +493,14 @@ export default function WorkWithMePage() {
           </h2>
           <p className="mt-5 font-body text-brand-cream/60 leading-relaxed">
             The creators who win aren&apos;t smarter or more talented. They
-            decided to start and refused to stop. If that&apos;s you, let&apos;s talk.
+            decided to start and refused to stop. If that&apos;s you, start with
+            the audit.
           </p>
           <a
             href="#book-call"
             className="mt-7 inline-flex items-center gap-2 px-8 py-4 bg-brand-red text-white font-body font-bold text-lg rounded-xl hover:bg-brand-red-light transition-colors shadow-lg shadow-brand-red/20"
           >
-            Book Your Call
+            Book the $497 Audit
             <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
               <path strokeLinecap="round" strokeLinejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
             </svg>

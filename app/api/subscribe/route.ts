@@ -11,10 +11,6 @@ const LISTS = {
   COMMUNITY_WAITLIST: 25,      // Systems Over Hustle pre-launch
   SET_IN_STONE_WAITLIST: 26,   // Book 2 launch list
   BOOK_OWNER_VERIFIED: 27,     // confirmed book buyers
-  // Was 28, which DOES NOT EXIST in Brevo. Every id 1 to 60 was checked; 28
-  // is absent, and Brevo rejects a contact create with an invalid list id.
-  // 7 is AC YouTube Leads, where the rest of the site's leads land.
-  DISCOVERY_CALL: 7,           // /work-with-me leads
   WORKSHEETS_BUNDLE: 29,       // /worksheets downloaders
   PROMPTS_BUNDLE: 30,          // /prompts downloaders
 } as const
@@ -23,7 +19,6 @@ const TEMPLATES = {
   ASSET_DELIVERY: 102, // CSY · Asset Delivery (Day 0) — sends a PDF
   COMMUNITY_WELCOME: 103, // CSY · Community Waitlist Welcome (Day 0)
   SET_IN_STONE_WELCOME: 104, // CSY · Set in Stone Waitlist Welcome (Day 0)
-  DISCOVERY_CALL: 105, // CSY · Discovery Call Confirmation (Day 0)
 } as const
 
 const SITE = 'https://crazysimpleyoutube.com'
@@ -141,7 +136,6 @@ async function sendDeliveryEmail(
 function pickWelcomeTemplate(tags: string[]): number | null {
   if (tags.includes('community_waitlist')) return TEMPLATES.COMMUNITY_WELCOME
   if (tags.includes('set_in_stone_waitlist')) return TEMPLATES.SET_IN_STONE_WELCOME
-  if (tags.includes('discovery_call_request')) return TEMPLATES.DISCOVERY_CALL
   return null
 }
 

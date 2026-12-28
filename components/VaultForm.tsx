@@ -95,7 +95,7 @@ export default function VaultForm() {
             I bought Crazy Simple YouTube on Amazon.
           </strong>
           <span className="block text-vault-dark/55 mt-0.5">
-            Check this to also get the 2-hour live Zoom bonus call.
+            Check this so we know you already have it.
           </span>
         </span>
       </label>

@@ -2,6 +2,22 @@
 
 Newest first. One entry per working session. Plain language, no dashes.
 
+## 2026-12-28 | No free calls anywhere on the site
+
+**Why**
+- Aaron: "there are no free calls scan the entire website".
+
+**Done**
+- /work-with-me: "Discovery Call" is gone. Every button names the $497 audit. The FAQ no longer says prices are shared on a call.
+- /vault, its form and its thank you page: removed the free 2 hour Zoom "in late June 2026". The date passed six months ago and the page still promised it.
+- /api/vault no longer sends Brevo template 107, which confirmed that call. Book buyers still get the book-buyer tag and list 32.
+- /api/subscribe no longer sends Brevo template 105, which promised a 30 minute discovery call. The form that used it was on no page and is deleted.
+- /privacy: "discovery call" is now "paid session".
+
+**Left open**
+- The Vault PDF cover still says "BOOK A STRATEGY CALL" with no price. Its generator is outside this repo.
+- Waitlist, book bonus and done for you wording. See the conversion plan.
+
 ## 2026-11-10 | Viral Video Vault PDF: cover now fits on page 1
 
 **Why**
