@@ -7,14 +7,15 @@ import PromptCard from '@/components/PromptCard'
 import { prompts } from '@/lib/prompts-data'
 
 interface PageProps {
-  params: { slug: string }
+  params: Promise<{ slug: string }>
 }
 
 export function generateStaticParams() {
   return prompts.map((p) => ({ slug: p.slug }))
 }
 
-export function generateMetadata({ params }: PageProps): Metadata {
+export async function generateMetadata(props: PageProps): Promise<Metadata> {
+  const params = await props.params
   const prompt = prompts.find((p) => p.slug === params.slug)
   if (!prompt) return { title: 'Prompt not found' }
 
@@ -29,7 +30,8 @@ export function generateMetadata({ params }: PageProps): Metadata {
   }
 }
 
-export default function PromptPage({ params }: PageProps) {
+export default async function PromptPage(props: PageProps) {
+  const params = await props.params
   const prompt = prompts.find((p) => p.slug === params.slug)
   if (!prompt) notFound()
 

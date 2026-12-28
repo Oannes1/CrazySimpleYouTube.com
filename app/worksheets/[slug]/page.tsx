@@ -25,7 +25,7 @@ import {
  */
 
 interface PageProps {
-  params: { slug: string }
+  params: Promise<{ slug: string }>
 }
 
 const partColors: Record<WorksheetPart, string> = {
@@ -39,7 +39,8 @@ export function generateStaticParams() {
   return worksheets.map((w) => ({ slug: w.slug }))
 }
 
-export function generateMetadata({ params }: PageProps): Metadata {
+export async function generateMetadata(props: PageProps): Promise<Metadata> {
+  const params = await props.params
   const w = worksheets.find((x) => x.slug === params.slug)
   if (!w) return { title: 'Worksheet not found' }
 
@@ -56,7 +57,8 @@ export function generateMetadata({ params }: PageProps): Metadata {
   }
 }
 
-export default function WorksheetPage({ params }: PageProps) {
+export default async function WorksheetPage(props: PageProps) {
+  const params = await props.params
   const w = worksheets.find((x) => x.slug === params.slug)
   if (!w) notFound()
 

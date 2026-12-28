@@ -10,11 +10,10 @@ const AMAZON_LINK =
   process.env.NEXT_PUBLIC_AMAZON_LINK ||
   'https://www.amazon.com/dp/B0GWYK8TX6'
 
-export default function VaultThankYouPage({
-  searchParams,
-}: {
-  searchParams: { book?: string }
+export default async function VaultThankYouPage(props: {
+  searchParams: Promise<{ book?: string }>
 }) {
+  const searchParams = await props.searchParams
   const bookPurchased = searchParams.book === 'true'
 
   return (

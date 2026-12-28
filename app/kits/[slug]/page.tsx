@@ -11,14 +11,15 @@ import { gear } from '@/lib/gear-data'
 import { amazonLink } from '@/lib/amazon'
 
 interface PageProps {
-  params: { slug: string }
+  params: Promise<{ slug: string }>
 }
 
 export function generateStaticParams() {
   return kits.map((k) => ({ slug: k.slug }))
 }
 
-export function generateMetadata({ params }: PageProps): Metadata {
+export async function generateMetadata(props: PageProps): Promise<Metadata> {
+  const params = await props.params
   const kit = kits.find((k) => k.slug === params.slug)
   if (!kit) return { title: 'Kit not found' }
   return {
@@ -54,7 +55,8 @@ const accentClasses: Record<string, { wash: string; numeral: string; rule: strin
   },
 }
 
-export default function KitPage({ params }: PageProps) {
+export default async function KitPage(props: PageProps) {
+  const params = await props.params
   const kit = kits.find((k) => k.slug === params.slug)
   if (!kit) notFound()
 

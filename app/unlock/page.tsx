@@ -10,11 +10,10 @@ export const metadata: Metadata = {
   robots: { index: false, follow: false },
 }
 
-export default function UnlockPage({
-  searchParams,
-}: {
-  searchParams: { next?: string }
+export default async function UnlockPage(props: {
+  searchParams: Promise<{ next?: string }>
 }) {
+  const searchParams = await props.searchParams
   // Sanitize: only allow same-origin /pdfs/* paths
   const raw = searchParams.next || ''
   const next = raw.startsWith('/pdfs/') ? raw : '/resources'
