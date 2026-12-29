@@ -41,7 +41,7 @@ const bookCompanion = [
   {
     href: '/community',
     title: 'Systems Over Hustle',
-    desc: 'The community where book readers turn the strategies into real results. Founding pricing frozen for as long as you stay.',
+    desc: 'The community where book readers turn the strategies into real results. Your first 30 days are free.',
     badge: '$99/mo',
   },
   {
