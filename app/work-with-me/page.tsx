@@ -14,10 +14,10 @@ const tiers = [
     name: 'Community',
     tag: 'DIY + Peer Support',
     description:
-      'For business owners who want the system, the templates, and a peer group to build alongside. Monthly Q&A with Aaron, plug-and-play frameworks, accountability pods.',
+      'For business owners who want the system, the templates, and a peer group to build alongside. Two live calls a month with Aaron, plug-and-play frameworks, accountability pods.',
     bestFor: 'Just starting, or building consistency',
     bullets: [
-      'Monthly live Q&A with Aaron',
+      'Two live calls a month with Aaron',
       'Plug-and-play templates',
       'Peer accountability pods',
       'Workshops and behind-the-scenes',
@@ -439,7 +439,7 @@ export default function WorkWithMePage() {
               >
                 Start with the community
               </a>{' '}
-              ($99/mo) or{' '}
+              (30 days free, then $99/mo) or{' '}
               <a
                 href="/bonus"
                 className="text-brand-red hover:text-brand-red-light underline underline-offset-2 font-semibold"

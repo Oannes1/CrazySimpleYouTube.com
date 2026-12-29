@@ -1,20 +1,35 @@
 import type { Metadata } from 'next'
 import Navigation from '@/components/Navigation'
 import Footer from '@/components/Footer'
-import LeadCaptureForm from '@/components/LeadCaptureForm'
 
 export const metadata: Metadata = {
   title: 'The Crazy Simple YouTube Community | Aaron Cuha',
   description:
-    'Get feedback on your channel, ask questions, connect with creators. The Systems Over Hustle community where the strategies in Crazy Simple YouTube turn into real results. $99 a month.',
+    'Get feedback on your channel, ask questions, connect with creators. The Systems Over Hustle community where the strategies in Crazy Simple YouTube turn into real results. 30 days free, then $99 a month.',
 }
 
-const COMMUNITY_URL = 'https://www.aaroncuha.com/community'
+const JOIN_URL = 'https://community.aaroncuha.com/join'
+
+// Mirrors the live offer on the community platform's own join page. If the
+// number of free days changes there, change it here in the same session.
+const TERMS =
+  '30 days free, then $99 a month. Card on file, nothing charged today. Cancel before day 31 and you pay nothing.'
+
+function JoinButton() {
+  return (
+    <a
+      href={JOIN_URL}
+      className="inline-flex w-full sm:w-auto items-center justify-center px-8 py-4 bg-brand-red text-white font-body font-bold text-lg rounded-xl hover:bg-brand-red-light transition-colors shadow-lg shadow-brand-red/20"
+    >
+      Start 30 Days Free
+    </a>
+  )
+}
 
 const benefits = [
   {
-    title: 'Monthly live Q&A',
-    desc: 'Thursdays at 10am Mountain. Bring your channel, your titles, your hooks. Aaron answers your specific questions.',
+    title: 'Two live calls a month',
+    desc: 'The first and third Monday of the month. Bring your channel, your titles, your hooks. Aaron answers your specific questions.',
   },
   {
     title: 'Plug-and-play templates',
@@ -42,7 +57,7 @@ const benefits = [
   },
   {
     title: 'First access to everything',
-    desc: 'Courses, tools, and any new offering goes to community members first, often at founding pricing.',
+    desc: 'Courses, tools, and any new offering goes to community members first.',
   },
 ]
 
@@ -50,13 +65,13 @@ const isFor = [
   'You bought the book and you\'re actually doing the work.',
   'You want feedback on your titles, thumbnails, and hooks before you publish.',
   'You want to see what\'s working for other creators in your niche right now.',
-  'You want monthly live calls with Aaron answering your specific questions.',
+  'You want two live calls a month with Aaron answering your specific questions.',
 ]
 
 const isNotFor = [
   'You\'re looking for a hangout. We track wins, not vibes.',
   'You haven\'t started yet and you\'re hoping the community will motivate you. Start filming first.',
-  'You expect Aaron to build your channel for you. That\'s the YouTube management service.',
+  'You expect Aaron to build your channel for you. That work is yours.',
 ]
 
 const faqs = [
@@ -81,8 +96,8 @@ const faqs = [
     a: 'No. The book is written for any business owner. The community has agents, mortgage brokers, coaches, consultants, attorneys, financial advisors, and creators across niches.',
   },
   {
-    q: 'When does it launch?',
-    a: 'It is open now, in beta, and we are letting people in a group at a time so the coaching calls stay small. Waitlist goes first, in order. Founding members lock in $99/mo for as long as they stay. The waitlist is just a sign up, no payment.',
+    q: 'Is it open now?',
+    a: 'Yes. There is no waitlist. Your first 30 days are free, then it is $99 a month or $999 a year. Your card goes on file and nothing is charged that day. Cancel before day 31 and you pay nothing.',
   },
 ]
 
@@ -106,71 +121,26 @@ export default function CommunityPage() {
               strategies in <em>Crazy Simple YouTube</em> turn into real results.
             </p>
 
-            {/* Waitlist card */}
+            {/* Join card */}
             <div className="mt-10 max-w-md mx-auto p-7 sm:p-8 rounded-2xl bg-white/[0.03] border border-white/[0.08]">
               <div className="font-body text-xs tracking-[0.2em] uppercase text-brand-red font-bold">
-                The Waitlist
+                Now Open
               </div>
               <h3 className="mt-3 font-display text-2xl sm:text-3xl font-normal uppercase text-brand-cream">
-                Waitlist Open
+                Try It Free
                 <br />
-                <span className="text-brand-red">Onboarding In Waves</span>
+                <span className="text-brand-red">For 30 Days</span>
               </h3>
               <p className="mt-4 font-body text-sm text-brand-cream/60 leading-relaxed">
-                Sign up for the waitlist now. No payment. No card.{' '}
-                <strong className="text-brand-cream font-semibold">
-                  Founding members lock in $99/mo, frozen for as long as they
-                  stay
-                </strong>{' '}
-                (or $999/yr, which is one month free).
+                Then $99 a month, or $999 a year, which saves you $189.
               </p>
-
-              {/* Inline waitlist form */}
-              <div className="mt-6 text-left">
-                <LeadCaptureForm
-                  tags={['src_community', 'community_waitlist']}
-                  listIds={[25]}
-                  ctaLabel="Get on the Waitlist"
-                  successHeading="On the list."
-                  successText="You're on the list. You get an invite before the doors open publicly."
-                />
+              <div className="mt-6">
+                <JoinButton />
               </div>
-
-              <p className="mt-4 font-body text-xs text-brand-cream/40 text-center">
-                Just a sign up. No payment until doors open.
+              <p className="mt-4 font-body text-xs text-brand-cream/50 text-center">
+                {TERMS}
               </p>
             </div>
-          </div>
-        </section>
-
-        {/* Book promo */}
-        <section className="relative max-w-3xl mx-auto px-5 sm:px-8 mb-16 sm:mb-24">
-          <div className="rounded-2xl bg-gradient-to-br from-brand-red/[0.08] to-brand-red/[0.02] border border-brand-red/15 p-7 sm:p-10">
-            <div className="font-body text-xs tracking-[0.2em] uppercase text-brand-red font-bold">
-              Bought the Book?
-            </div>
-            <h2 className="mt-3 font-display text-2xl sm:text-3xl font-normal uppercase text-brand-cream">
-              Get 3 Months Free <span className="text-brand-red">+ 3 Months Group Coaching</span>
-            </h2>
-            <p className="mt-4 font-body text-brand-cream/70 leading-relaxed">
-              If you bought <em>Crazy Simple YouTube</em>, your first 3 months
-              in the community are on us, plus 3 months of group coaching. Drop
-              your email below and we&apos;ll send your invite the day the
-              community opens.
-            </p>
-
-            <div className="mt-6 max-w-md">
-              <LeadCaptureForm
-                tags={['src_community', 'community_waitlist', 'book_owner_unverified']}
-                listIds={[25]}
-                ctaLabel="Claim My 3 Months Free"
-                successHeading="On the list."
-                successText="We'll email you the day the community opens with your invite link."
-              />
-            </div>
-            <p className="mt-3 font-body text-xs text-brand-cream/30">
-              Honor system for now. We may verify Amazon order ID closer to launch.
-            </p>
           </div>
         </section>
 
@@ -277,39 +247,15 @@ export default function CommunityPage() {
           </div>
         </section>
 
-        {/* Final CTA — waitlist focused */}
-        <section className="relative max-w-2xl mx-auto px-5 sm:px-8">
-          <div className="text-center mb-8">
-            <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-normal uppercase text-brand-cream leading-[0.95]">
-              Stop Building <span className="text-brand-red">Alone.</span>
-            </h2>
-            <p className="mt-4 font-body text-brand-cream/55">
-              Open now and onboarding in waves. Sign up free, lock in founding pricing
-              when the community opens.
-            </p>
+        {/* Final CTA */}
+        <section className="relative max-w-2xl mx-auto px-5 sm:px-8 text-center">
+          <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-normal uppercase text-brand-cream leading-[0.95]">
+            Stop Building <span className="text-brand-red">Alone.</span>
+          </h2>
+          <div className="mt-8">
+            <JoinButton />
           </div>
-
-          <div className="rounded-2xl bg-white/[0.02] border border-white/[0.08] p-7 sm:p-9">
-            <LeadCaptureForm
-              tags={['src_community', 'community_waitlist']}
-              listIds={[25]}
-              ctaLabel="Get on the Waitlist"
-              successHeading="On the list."
-              successText="You're on the list. You get an invite before the doors open publicly."
-            />
-          </div>
-
-          <p className="mt-5 font-body text-xs text-brand-cream/35 text-center">
-            Just a sign up. No payment now. Read more at{' '}
-            <a
-              href={COMMUNITY_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-brand-cream/55 underline hover:text-brand-cream"
-            >
-              aaroncuha.com/community
-            </a>
-          </p>
+          <p className="mt-5 font-body text-sm text-brand-cream/55">{TERMS}</p>
         </section>
       </main>
       <Footer />

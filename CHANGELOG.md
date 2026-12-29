@@ -2,6 +2,20 @@
 
 Newest first. One entry per working session. Plain language, no dashes.
 
+## 2026-12-28 | The community door is open: Start 30 Days Free
+
+**Why**
+- The community is open and gives 30 days free, but this site still offered a waitlist and a book bonus that has closed.
+
+**Done**
+- /community and the home page: the waitlist forms are now "Start 30 Days Free" buttons to community.aaroncuha.com/join, with the full terms beside them.
+- /community: the "3 Months Free" box for book buyers is gone.
+- Live calls are now two a month, first and third Monday. The page said Thursdays at 10am.
+- Removed founding pricing and the line that sold YouTube management as a service on /community.
+
+**Left open**
+- "YouTube Management" is still a step on the home page.
+
 ## 2026-12-28 | No free calls anywhere on the site
 
 **Why**
