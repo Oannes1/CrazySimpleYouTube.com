@@ -2,6 +2,17 @@
 
 Newest first. One entry per working session. Plain language, no dashes.
 
+## 2027-01-01 | Footer links to Crazy Simple Press
+
+**Why**
+- Aaron: "implement the plan" (the Crazy Simple Press search plan). The imprint's new site is live and nothing here linked to it.
+
+**Done**
+- "More from Aaron" in the footer has a fourth card for Crazy Simple Press. The row is two across on tablets and four across on desktop.
+
+**Left open**
+- The home page data names Haymaker Publishing as the book's publisher, and bookseller listings name others. Aaron to say which is right.
+
 ## 2026-12-28 | The community door is open: Start 30 Days Free
 
 **Why**

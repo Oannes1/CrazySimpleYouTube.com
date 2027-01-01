@@ -30,6 +30,11 @@ const network = [
     href: 'https://theprooftest.com',
     blurb: 'Two minutes to see if your channel is built or bluffing',
   },
+  {
+    name: 'Crazy Simple Press',
+    href: 'https://crazysimplepress.com',
+    blurb: 'A book imprint for coaches, founders and service-business experts',
+  },
 ]
 
 export default function Footer() {
@@ -60,7 +65,7 @@ export default function Footer() {
           <p className="font-body text-[0.6rem] tracking-[0.2em] uppercase text-brand-cream/30 font-medium mb-5">
             More from Aaron
           </p>
-          <div className="grid sm:grid-cols-3 gap-4">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
             {network.map((n) => (
               <a
                 key={n.href}
